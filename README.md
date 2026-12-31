@@ -68,9 +68,9 @@ The engx moving-trolley example uses a four-bar pose to place a load on a deck. 
 ## Reference
 
 - [API documentation](https://docs.rs/linkagex)
-- [Source](https://github.com/cmccomb/engx/tree/main/crates/linkagex)
-- [engx workspace](https://github.com/cmccomb/engx)
+- [Source](https://github.com/cmccomb/linkagex)
+- [engx umbrella](https://github.com/cmccomb/engx)
 
 ## License
 
-[MIT](https://github.com/cmccomb/engx/blob/main/crates/linkagex/LICENSE)
+[MIT](./LICENSE)
