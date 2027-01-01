@@ -45,6 +45,10 @@ to either side of the line from the crank tip to the rocker ground pivot.
 The branches meet at tangency. Sweep results report reachability and
 indeterminacy for each sample.
 
+## Cookbook
+
+[Four-bar position sweep](COOKBOOK.md) with a runnable example and reference results.
+
 ## Examples
 
 This slider example finds the positive-x pose for a driven pin.

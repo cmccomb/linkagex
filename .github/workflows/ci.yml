@@ -17,3 +17,5 @@ jobs:
         run: rustup toolchain install 1.87.0 --profile minimal
       - name: Test the crate
         run: cargo +1.87.0 test --locked
+      - name: Run the cookbook
+        run: cargo +1.87.0 run --locked --example four_bar_sweep
